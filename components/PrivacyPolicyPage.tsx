@@ -44,7 +44,7 @@ const PrivacyPolicyPage: React.FC<PrivacyPolicyPageProps> = ({ onBackToHome }) =
       <div className="relative z-10 w-full max-w-5xl mx-auto mt-16 space-y-12 px-4 md:px-0 text-gray-300 text-lg">
         <div className="bg-[#001f3f]/60 border border-white/5 rounded-3xl p-8 md:p-10 shadow-xl backdrop-blur-md space-y-6">
           <p>
-            At <strong>ORCA 4K TV</strong>, accessible from <a href="https://orca4ktv.com" className="text-[#00E5FF] hover:underline">orca4ktv.com</a>, one of our main priorities is the privacy of our visitors. This Privacy Policy document contains types of information that is collected and recorded by ORCA 4K TV and how we use it.
+            At <strong>ORCA 4K TV</strong>, accessible from <a href="https://orca4ktv.com/best-iptv" className="text-[#00E5FF] hover:underline">orca4ktv.com</a>, one of our main priorities is the privacy of our visitors. This Privacy Policy document contains types of information that is collected and recorded by ORCA 4K TV and how we use it.
           </p>
           <p>
             If you have additional questions or require more information about our Privacy Policy, do not hesitate to contact us.
