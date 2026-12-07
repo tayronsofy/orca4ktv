@@ -34,10 +34,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${base}/resellers`,         priority: 0.7 },
     { url: `${base}/blog`,              priority: 0.7 },
     { url: `${base}/about`,             priority: 0.5 },
-    { url: `${base}/privacy`,           priority: 0.3 },
-    { url: `${base}/terms`,             priority: 0.3 },
-    { url: `${base}/dmca`,              priority: 0.3 },
-    { url: `${base}/refund-policy`,     priority: 0.3 },
+    // privacy / terms / dmca / refund-policy are noindex, so they stay out of the sitemap
   ].map(r => ({ ...r, lastModified: today, changeFrequency: 'weekly' as const }))
 
   const blogRoutes: MetadataRoute.Sitemap = (await getPublishedPosts()).filter(post => !post.noindex).map(post => ({
