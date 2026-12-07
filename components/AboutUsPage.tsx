@@ -12,7 +12,7 @@ interface AboutUsPageProps {
 
 const AboutUsPage: React.FC<AboutUsPageProps> = ({ onBackToHome }) => {
   const router = useRouter()
-  const handleBack = onBackToHome || (() => router.push('/'))
+  const handleBack = onBackToHome || (() => router.push('/best-iptv'))
   // --- IMAGE SOURCES ---
   // Replaced base64 placeholders with direct URLs as requested.
 

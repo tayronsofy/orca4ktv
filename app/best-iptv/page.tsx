@@ -3,7 +3,7 @@ import { buildPageMetadata, codeDefaultsFrom } from '@/lib/seo/metadata'
 import { Suspense } from 'react'
 import Link from 'next/link'
 import Hero from '@/components/Hero'
-import HomePageClient from './HomePageClient'
+import HomePageClient from '../HomePageClient'
 import { getPublishedPosts } from '@/lib/posts'
 import TrustFacts from '@/components/seo/TrustFacts'
 
@@ -11,12 +11,12 @@ const codeMetadata: Metadata = {
   title: 'ORCA 4K TV - Premium 4K IPTV Streaming Service',
   description: 'ORCA 4K TV is a premium 4K IPTV streaming brand: 22,000+ live channels, 100,000+ movies, Anti Freeze CDN and AES-256 security across USA, UK, Canada, Germany & Netherlands. Explore plans, regions, tools and a free trial.',
   keywords: 'ORCA 4K TV, IPTV streaming service, premium IPTV, 4K IPTV, IPTV brand, live TV streaming, IPTV USA, IPTV UK, IPTV Canada, IPTV Germany, IPTV Netherlands, IPTV tools, IPTV free trial, Anti Freeze CDN, AES-256 IPTV, multi-device IPTV, cord cutting',
-  alternates: { canonical: 'https://orca4ktv.com/' },
+  alternates: { canonical: 'https://orca4ktv.com/best-iptv' },
   openGraph: {
     title: 'ORCA 4K TV - Premium 4K IPTV Streaming Service',
     description: 'The ORCA 4K TV brand home: 22,000+ live channels in 4K HDR, 100,000+ movies, Anti Freeze CDN, AES-256 security, and dedicated coverage across 5 countries. Explore plans, tools and a free trial.',
     type: 'website',
-    url: 'https://orca4ktv.com/',
+    url: 'https://orca4ktv.com/best-iptv',
     images: [{ url: 'https://orca4ktv.com/og-image.jpg', width: 1200, height: 630 }],
   },
   twitter: {

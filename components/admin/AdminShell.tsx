@@ -70,7 +70,7 @@ export default function AdminShell({
 
             <div className="flex items-center gap-3">
               <Link
-                href="/"
+                href="/best-iptv"
                 target="_blank"
                 className="hidden sm:inline text-gray-500 hover:text-white text-sm transition-colors"
                 title="View site"

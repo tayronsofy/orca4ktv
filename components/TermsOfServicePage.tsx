@@ -12,7 +12,7 @@ interface TermsOfServicePageProps {
 
 const TermsOfServicePage: React.FC<TermsOfServicePageProps> = ({ onBackToHome }) => {
   const router = useRouter()
-  const handleBack = onBackToHome || (() => router.push('/'))
+  const handleBack = onBackToHome || (() => router.push('/best-iptv'))
   return (
     <section className="relative min-h-screen flex flex-col items-center justify-center py-24 bg-gradient-to-br from-[#00050d] via-[#001a36] to-[#00050d] px-4 overflow-hidden">
       <SEO

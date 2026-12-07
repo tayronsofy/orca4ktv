@@ -47,7 +47,7 @@ export default function IPTVShopPage() {
               {
                 '@type': 'BreadcrumbList',
                 itemListElement: [
-                  { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://orca4ktv.com/' },
+                  { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://orca4ktv.com/best-iptv' },
                   { '@type': 'ListItem', position: 2, name: 'IPTV Shop', item: 'https://orca4ktv.com/iptv-shop' },
                 ],
               },
@@ -167,7 +167,7 @@ export default function IPTVShopPage() {
         <div className="max-w-6xl mx-auto relative z-10">
           {/* Breadcrumb */}
           <nav className="flex items-center gap-2 text-sm text-gray-500 mb-8" aria-label="Breadcrumb">
-            <Link href="/" className="hover:text-gray-300 transition-colors">Home</Link>
+            <Link href="/best-iptv" className="hover:text-gray-300 transition-colors">Home</Link>
             <span>/</span>
             <span className="text-gray-300 font-medium">IPTV Shop</span>
           </nav>

@@ -16,7 +16,7 @@ export interface SeoRegistryEntry {
 export const SEO_PAGES: SeoRegistryEntry[] = [
   {
     key: 'home',
-    path: '/',
+    path: '/best-iptv',
     label: 'Homepage',
     defaultTitle: 'ORCA 4K TV - Premium 4K IPTV Streaming Service',
     defaultDescription:

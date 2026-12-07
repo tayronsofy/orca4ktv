@@ -16,7 +16,7 @@ const codeMetadata: Metadata = {
       'en-CA': 'https://orca4ktv.com/iptv-canada',
       'fr-CA': 'https://orca4ktv.com/iptv-canada',
       'sv-SE': 'https://orca4ktv.com/iptv-sweden',
-      'x-default': 'https://orca4ktv.com/',
+      'x-default': 'https://orca4ktv.com/best-iptv',
     },
   },
   openGraph: {

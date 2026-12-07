@@ -41,7 +41,7 @@ function ForgotPasswordForm() {
     <div style={{ paddingTop: '140px' }} className="min-h-screen bg-[#001f3f] flex items-start justify-center px-4 pb-16">
       <div className="w-full max-w-md">
         <div className="text-center mb-8">
-          <Link href="/">
+          <Link href="/best-iptv">
             <img src="/logo.png?v=6" alt="Orca 4K TV" className="h-14 w-auto mx-auto mb-6" width={1432} height={704} loading="lazy" />
           </Link>
           <h1 className="text-2xl font-black text-white">Forgot your password?</h1>

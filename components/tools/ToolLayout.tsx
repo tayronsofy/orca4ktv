@@ -44,7 +44,7 @@ export default function ToolLayout({ slug, category, description, children, howT
           <nav className="text-sm text-gray-400 mb-6" aria-label="Breadcrumb">
             <ol className="flex flex-wrap items-center gap-2">
               <li>
-                <Link href="/" className="hover:text-[#00E5FF]">Home</Link>
+                <Link href="/best-iptv" className="hover:text-[#00E5FF]">Home</Link>
                 <span className="mx-2">/</span>
               </li>
               <li>

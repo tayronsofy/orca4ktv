@@ -127,7 +127,7 @@ const ContactPage: React.FC = () => {
 
           {/* Back Button */}
           <button
-            onClick={() => router.push('/')}
+            onClick={() => router.push('/best-iptv')}
             className="inline-flex items-center justify-center gap-2 w-full py-4 bg-white/5 hover:bg-white/10 text-gray-300 border border-white/10 rounded-2xl font-bold uppercase text-xs tracking-wider transition-all duration-300 mt-6 lg:mt-0"
           >
             <i className="fas fa-arrow-left text-[10px]"></i> Back to Home

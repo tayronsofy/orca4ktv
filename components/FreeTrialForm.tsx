@@ -27,7 +27,7 @@ interface FreeTrialFormProps {
 
 const FreeTrialForm: React.FC<FreeTrialFormProps> = ({ onBackToHome }) => {
   const router = useRouter()
-  const handleBack = onBackToHome || (() => router.push('/'))
+  const handleBack = onBackToHome || (() => router.push('/best-iptv'))
 
   const [loading, setLoading] = useState(false);
   const [submitted, setSubmitted] = useState(false);

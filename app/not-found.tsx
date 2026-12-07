@@ -13,7 +13,7 @@ export default function NotFound() {
       </p>
       <div className="flex flex-wrap gap-4 justify-center">
         <Link
-          href="/"
+          href="/best-iptv"
           className="bg-[#003580] text-white px-8 py-3 rounded-full text-sm font-black uppercase tracking-wider hover:bg-[#003566] transition-colors"
         >
           Go home

@@ -28,6 +28,9 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Homepage lives at /best-iptv (the root URL was dropped from Google's index)
+      { source: '/', has: [{ type: 'host', value: 'www.orca4ktv.com' }], destination: 'https://orca4ktv.com/best-iptv', permanent: true },
+      { source: '/', destination: '/best-iptv', permanent: true },
       {
         source: '/:path*',
         has: [{ type: 'host', value: 'www.orca4ktv.com' }],

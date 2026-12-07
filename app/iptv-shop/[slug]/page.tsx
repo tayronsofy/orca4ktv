@@ -38,7 +38,7 @@ export default async function PlanPage({ params }: { params: Promise<{ slug: str
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://orca4ktv.com/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://orca4ktv.com/best-iptv' },
           { '@type': 'ListItem', position: 2, name: 'IPTV Shop', item: 'https://orca4ktv.com/iptv-shop' },
           { '@type': 'ListItem', position: 3, name: plan.name, item: `https://orca4ktv.com/iptv-shop/${plan.slug}` },
         ],
@@ -134,7 +134,7 @@ export default async function PlanPage({ params }: { params: Promise<{ slug: str
         <div className="max-w-5xl mx-auto relative z-10">
           {/* Breadcrumb */}
           <nav className="flex items-center gap-2 text-sm text-gray-500 mb-8 flex-wrap" aria-label="Breadcrumb">
-            <Link href="/" className="hover:text-gray-300 transition-colors">Home</Link>
+            <Link href="/best-iptv" className="hover:text-gray-300 transition-colors">Home</Link>
             <span>/</span>
             <Link href="/iptv-shop" className="hover:text-gray-300 transition-colors">IPTV Shop</Link>
             <span>/</span>
